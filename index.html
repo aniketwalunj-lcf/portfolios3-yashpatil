@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yash Patil — MIS Executive and Junior Data Executive portfolio.">
+<title>Yash Patil | MIS & Data Executive Portfolio</title>
+<style>
+:root{--ink:#18231f;--muted:#68756f;--green:#176b52;--green2:#e9f4ef;--orange:#d77a42;--line:#e7ece9;--paper:#fff;--soft:#f8faf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.68 Inter,"Segoe UI",Arial,sans-serif}
+a{color:inherit;text-decoration:none}a:hover{color:var(--green)}
+.wrap{width:min(1120px,92%);margin:auto}
+.header{border-bottom:1px solid var(--line);background:#fff;position:relative}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:16px;font-weight:850;letter-spacing:1px}.brand b{color:var(--green)}
+.navlinks{display:flex;gap:24px;flex-wrap:wrap;font-size:12px;color:#58665f}
+.navlinks a:hover{color:var(--green)}
+.hero{padding:58px 0 54px;display:grid;grid-template-columns:1.3fr .7fr;gap:56px;align-items:center}
+.overline{display:flex;align-items:center;gap:9px;color:var(--green);font-size:11px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}
+.overline:before{content:"";width:25px;height:2px;background:var(--orange)}
+h1{font-size:clamp(42px,6vw,64px);line-height:1.06;letter-spacing:-2px;margin:14px 0 9px}
+.role{font-size:15px;font-weight:750;color:var(--green)}
+.hero p{max-width:650px;color:var(--muted);font-size:16px;margin:18px 0 23px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;padding:11px 16px;border-radius:5px;font-size:12px;font-weight:750;border:1px solid var(--green)}
+.btn:hover{background:#10543f;color:#fff;text-decoration:none}
+.btn.light{background:#fff;color:var(--green);border-color:#cbdcd3}
+.profile{justify-self:center;width:min(290px,100%);position:relative}
+.profile:after{content:"";position:absolute;z-index:0;right:-13px;bottom:-13px;width:78%;height:78%;border:2px solid #dcebe4;border-radius:4px}
+.photo{position:relative;z-index:1;width:100%;height:360px;object-fit:cover;object-position:center center;display:block;background:#e8f0ec;border-radius:4px}
+.photo-caption{font-size:10px;color:#8b9690;text-align:center;margin-top:18px}
+section{padding:43px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
+.section-no{font-size:10px;letter-spacing:1.5px;color:var(--orange);font-weight:850}
+h2{font-size:25px;letter-spacing:-.5px;margin:3px 0 0}
+.section-note{font-size:11px;color:#89948e}
+.summary{color:#5f6c65;max-width:980px;margin:0}
+.info-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:23px}
+.info{border:1px solid var(--line);border-radius:7px;padding:15px;background:#fff}
+.info strong{display:block;font-size:14px;color:var(--green)}.info span{font-size:11px;color:var(--muted)}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.project{border:1px solid var(--line);border-radius:8px;padding:19px;background:#fff;transition:.18s}
+.project:hover{border-color:#b9d5c7;box-shadow:0 8px 24px #173b2a0b;transform:translateY(-2px)}
+.project-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.project-icon{width:38px;height:38px;border-radius:9px;background:var(--green2);display:grid;place-items:center;color:var(--green)}
+.project-icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.project-type{font-size:10px;color:#7b8981;background:#f5f7f6;padding:4px 8px;border-radius:20px}
+.project h3{font-size:16px;margin:12px 0 7px}
+.project p{font-size:12px;color:#69766f;margin:6px 0}
+.project strong{color:#35453d}
+.tools{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.tool{font-size:10px;padding:4px 7px;background:#f6f8f7;border:1px solid #e8eeea;border-radius:4px;color:#4f6257}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.skill-card{border:1px solid var(--line);padding:16px;border-radius:7px}
+.skill-title{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:800;margin-bottom:11px}
+.skill-icon{width:30px;height:30px;border-radius:7px;background:var(--green2);color:var(--green);display:grid;place-items:center;font-size:15px}
+.skill-list{display:flex;flex-wrap:wrap;gap:6px}
+.skill-list span{font-size:11px;color:#647168;background:#f8faf9;padding:4px 7px;border-radius:4px}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.timeline-card{border:1px solid var(--line);border-radius:7px;padding:17px}
+.timeline-card h3{font-size:14px;margin:0 0 4px}
+.timeline-card small{font-size:11px;color:var(--green);font-weight:750}
+.timeline-card p{font-size:12px;color:var(--muted);margin:8px 0 0}
+.contact-panel{background:#f5f9f6;border:1px solid #e1ece5;padding:23px;border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.contact-panel h3{font-size:19px;margin:0 0 3px}.contact-panel p{font-size:12px;color:var(--muted);margin:0}
+.contact-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:15px;font-size:12px;color:#627168}
+footer{padding:20px 0;color:#929d96;font-size:10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.nav{height:auto;padding:17px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:13px}.hero{grid-template-columns:1fr;gap:32px;padding:42px 0}.profile{justify-self:start;width:min(240px,75%)}.project-grid,.timeline{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr 1fr}.info-strip{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column;gap:4px}}
+@media(max-width:460px){.skill-grid{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<div class="header"><div class="wrap nav">
+<a class="brand" href="#home">YP<span>.</span> <b>PORTFOLIO</b></a>
+<nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+</div></div>
+<header class="wrap hero" id="home">
+<div>
+<div class="overline">MIS Reporting · Data Operations · Analytics</div>
+<h1>Yash Patil</h1>
+<div class="role">MIS Executive | Junior Data Executive</div>
+<p>Organised and detail-focused professional interested in transforming operational data into accurate reports, meaningful summaries and useful business information. Focused on data accuracy, reporting discipline, spreadsheet efficiency and continuous improvement.</p>
+<div class="actions"><a class="btn" href="#projects">Explore Work <span>↗</span></a><a class="btn light" href="portfolio.pdf" download>↓ Download Portfolio PDF</a></div>
+</div>
+<aside class="profile">
+<img class="photo" src="profile_photo.jpg" alt="Yash Patil professional profile photo">
+</aside>
+</header>
+<main>
+<section id="about"><div class="wrap">
+<div class="section-head"><div><div class="section-no">01 / PROFILE</div><h2>Professional Summary</h2></div><div class="section-note">Accuracy · Reporting · Data Support</div></div>
+<p class="summary">Detail-oriented aspiring MIS Executive and Junior Data Executive with an interest in data management, reporting and business operations. Familiar with Microsoft Excel, data validation, spreadsheet functions, report preparation and organising information for day-to-day decision-making. Able to work methodically with structured data, maintain consistency, identify discrepancies and present information in a clear format. Brings a responsible approach to deadlines, documentation and coordination, with a willingness to learn new reporting systems and improve operational processes. Seeking an opportunity to support teams through reliable MIS reporting and data administration.</p>
+<div class="info-strip"><div class="info"><strong>MIS Reporting</strong><span>Structured reports and recurring updates</span></div><div class="info"><strong>Data Accuracy</strong><span>Validation, consistency and attention to detail</span></div><div class="info"><strong>Office Productivity</strong><span>Excel-based tracking and documentation</span></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head"><div><div class="section-no">02 / WORK SAMPLES</div><h2>Projects & Practical Work</h2></div><div class="section-note">Sample case studies — customise with verified work</div></div>
+<div class="project-grid">
+<article class="project"><div class="project-top"><div class="project-icon"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h17"/><path d="m7 15 4-4 3 2 6-7"/></svg></div><span class="project-type">MIS Reporting</span></div><h3>Monthly MIS Reporting Tracker</h3><p><strong>Objective:</strong> Create a consistent monthly reporting format to consolidate operational data and monitor key updates.</p><p><strong>Approach:</strong> Organise source records, apply spreadsheet formulas, validate entries and prepare summary views for review.</p><p><strong>Deliverable:</strong> Structured tracker with summary metrics, reporting period filters and exception checks.</p><div class="tools"><span class="tool">Excel</span><span class="tool">Pivot Tables</span><span class="tool">COUNTIFS</span><span class="tool">Charts</span></div></article>
+<article class="project"><div class="project-top"><div class="project-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15v-3m5 3V8m5 7v-5"/></svg></div><span class="project-type">Dashboard</span></div><h3>Operations Performance Dashboard</h3><p><strong>Objective:</strong> Present routine operational indicators in a single view for faster monitoring.</p><p><strong>Approach:</strong> Clean and structure tabular data, define KPI calculations and display trends through charts and summary cards.</p><p><strong>Deliverable:</strong> Interactive dashboard concept with filters and category-level comparisons.</p><div class="tools"><span class="tool">Power BI</span><span class="tool">Power Query</span><span class="tool">DAX</span><span class="tool">Excel</span></div></article>
+<article class="project"><div class="project-top"><div class="project-icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3 2 0 3.8-.3 5.2-.8"/></svg></div><span class="project-type">Data Management</span></div><h3>Data Cleaning & Validation Workbook</h3><p><strong>Objective:</strong> Improve the consistency and usability of a sample operational dataset.</p><p><strong>Approach:</strong> Identify blanks, duplicates and inconsistent formats; apply validation rules and standardise fields.</p><p><strong>Deliverable:</strong> Cleaned workbook with quality checks and a concise data issue summary.</p><div class="tools"><span class="tool">Excel</span><span class="tool">Data Validation</span><span class="tool">Remove Duplicates</span><span class="tool">Conditional Formatting</span></div></article>
+<article class="project"><div class="project-top"><div class="project-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8m-4-4v4"/><path d="M7 12h3l2-4 2 6 2-3h1"/></svg></div><span class="project-type">Automation</span></div><h3>Automated Report Preparation</h3><p><strong>Objective:</strong> Reduce repetitive steps involved in preparing and distributing recurring reports.</p><p><strong>Approach:</strong> Design a repeatable workflow for collecting data, preparing summaries and generating a formatted report.</p><p><strong>Deliverable:</strong> Demonstration workflow with documented steps and report template.</p><div class="tools"><span class="tool">Excel</span><span class="tool">Google Sheets</span><span class="tool">Apps Script</span><span class="tool">Email Reporting</span></div></article>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<div class="section-head"><div><div class="section-no">03 / CAPABILITIES</div><h2>Skills & Tools</h2></div><div class="section-note">Practical and professional capabilities</div></div>
+<div class="skill-grid">
+<div class="skill-card"><div class="skill-title"><span class="skill-icon">▦</span> Spreadsheet & MIS</div><div class="skill-list"><span>MS Excel</span><span>Pivot Tables</span><span>VLOOKUP / XLOOKUP</span><span>SUMIFS / COUNTIFS</span><span>Data Validation</span><span>Conditional Formatting</span></div></div>
+<div class="skill-card"><div class="skill-title"><span class="skill-icon">▥</span> Reporting & BI</div><div class="skill-list"><span>MIS Reports</span><span>KPI Tracking</span><span>Power BI</span><span>Power Query</span><span>Dashboard Basics</span><span>Charts & Summaries</span></div></div>
+<div class="skill-card"><div class="skill-title"><span class="skill-icon">⌘</span> Data Handling</div><div class="skill-list"><span>Data Entry</span><span>Data Cleaning</span><span>Data Verification</span><span>Record Maintenance</span><span>Documentation</span></div></div>
+<div class="skill-card"><div class="skill-title"><span class="skill-icon">↗</span> Digital Tools</div><div class="skill-list"><span>Google Sheets</span><span>Google Workspace</span><span>MS Word</span><span>MS PowerPoint</span><span>Email Communication</span></div></div>
+<div class="skill-card"><div class="skill-title"><span class="skill-icon">◎</span> Professional Skills</div><div class="skill-list"><span>Attention to Detail</span><span>Time Management</span><span>Team Coordination</span><span>Problem Solving</span><span>Communication</span></div></div>
+<div class="skill-card"><div class="skill-title"><span class="skill-icon">⌁</span> Additional Skills</div><div class="skill-list"><span>Basic SQL</span><span>Report Formatting</span><span>Process Follow-up</span><span>Task Prioritisation</span></div></div>
+</div>
+</div></section>
+
+<section id="background"><div class="wrap">
+<div class="section-head"><div><div class="section-no">04 / BACKGROUND</div><h2>Education & Experience</h2></div></div>
+<div class="timeline">
+<div class="timeline-card"><h3>B.Sc. Computer Science</h3><small>University of Pune</small><p>Undergraduate study in computer science, building a foundation in computing concepts, programming, databases and analytical problem-solving. Add the affiliated college name and graduation year if you want to display them.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="section-head"><div><div class="section-no">05 / CONTACT</div><h2>Let's Connect</h2></div></div>
+<div class="contact-panel"><div><h3>Reliable data. Clear reporting.</h3><p>Interested in MIS Executive and Junior Data Executive opportunities.</p></div><a class="btn" href="mailto:yash.patil@example.com">Contact Yash ↗</a></div>
+<div class="contact-links"><span>Email: <a href="mailto:yash.patil@example.com">yash.patil@example.com</a></span><span>LinkedIn: <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Profile</a></span><span>Location: Pune, Maharashtra, India</span></div>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 Yash Patil · MIS & Data Executive Portfolio</span><span><a href="portfolio.pdf" download>Download portfolio PDF ↓</a></span></footer>
+</body>
+</html>

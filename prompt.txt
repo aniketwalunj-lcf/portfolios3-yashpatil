@@ -1,0 +1,54 @@
+PROMPT — CREATE A PROFESSIONAL MIS EXECUTIVE / JUNIOR DATA EXECUTIVE PORTFOLIO
+
+Create a complete, polished, responsive portfolio website for the candidate whose details I provide. The design must be noticeably different from generic portfolio templates and MUST use a WHITE BACKGROUND. Use a clean professional layout with restrained green accents, dark readable typography, generous whitespace, subtle borders and a clear visual hierarchy.
+
+CANDIDATE DETAILS
+- Full name: [Full name]
+- Target role: MIS Executive | Junior Data Executive
+- Location: Pune, Maharashtra, India (change if required)
+- Email: [Email]
+- Phone (optional): [Phone]
+- LinkedIn: [URL]
+- GitHub: [URL]
+
+PROFILE
+Write a professional summary focused on MIS reporting, spreadsheet-based analysis, data accuracy, data validation, report preparation, operational support and communication. Use only the candidate's true skills and experience. Do not invent years of experience or achievements.
+
+SKILLS
+[List actual skills. Examples: MS Excel, Pivot Tables, VLOOKUP, XLOOKUP, SUMIFS, COUNTIFS, data validation, data cleaning, Power BI, Power Query, KPI reporting, Google Sheets, basic SQL, documentation and communication.]
+
+EDUCATION AND EXPERIENCE
+Provide exact qualifications, institutions, dates, employers, roles and responsibilities. If a detail is missing, use a visible editable placeholder and a neutral description of relevant learning or project-based practice instead of inventing credentials or employment.
+
+PROJECTS
+For each project include:
+- Project title and category
+- Objective / problem
+- Approach and steps performed
+- Tools used
+- Deliverable and verified outcome
+Use realistic MIS / junior data executive examples such as monthly MIS reporting tracker, operations dashboard, data cleaning and validation workbook, and recurring report preparation. Label sample case studies as samples. Do not invent numerical results or claim a concept is a production system.
+
+DESIGN / CODE REQUIREMENTS
+1. Build with semantic HTML5 and CSS; use minimal vanilla JavaScript only if necessary.
+2. Use a WHITE background throughout the main page.
+3. Create a distinctive professional visual pattern with green accents and subtle orange highlights, not a dark full-page theme.
+4. Add navigation: About, Projects, Skills, Background, Contact.
+5. Create a hero with name, target role, summary, profile photo and clear CTA links.
+6. Include a profile image referenced as `profile_photo.jpg`, styled with `object-fit: cover`; use meaningful alt text. Do not generate a fake realistic face. If no photo is provided, use a neutral placeholder.
+7. Add icons for skills and projects. Use inline SVG or simple self-contained icons; do not rely on unavailable icon fonts.
+8. Add a strong Professional Summary, four detailed projects, grouped skills, education / experience placeholders and contact details.
+9. Add a working PDF download link: `<a href="portfolio.pdf" download>Download Portfolio PDF</a>`.
+10. Make the page responsive for desktop, tablet and mobile, accessible and easy to navigate.
+11. Use valid HTML, working anchor links and correctly formatted URLs.
+12. Do not invent candidate information. Use placeholders for unknown details.
+
+DELIVERABLES
+Create a ZIP named `portfolios3-[candidate-name].zip` containing:
+- `index.html`
+- `profile_photo.jpg`
+- `portfolio.pdf` (a readable printable version of the portfolio)
+- `README.md`
+- `prompt.txt` (this full prompt)
+
+Ensure the PDF download button points to the exact included filename `portfolio.pdf`. Validate that all five files are included and provide the ZIP download link. Mention which sample fields need replacing before publication.
